@@ -1,0 +1,5 @@
+release,records released,extra records suppressed,total retained %,still k-anonymous,targets whose value is disclosed %
+B + 2-diverse income,28456,1500,94.34,True,0.0
+B + 3-diverse occupation,29872,84,99.04,True,0.0
+C + 2-diverse income,30040,117,99.6,True,0.0
+C + 3-diverse occupation,30154,3,99.97,True,0.0

@@ -1,0 +1,9 @@
+release,group,% of all records,% of suppressed records,n suppressed
+B,born outside the US,8.8,73.3,206
+B,non-White,14.0,66.0,206
+B,aged 70+,1.5,19.4,206
+B,earning >50K,24.9,17.5,206
+C,born outside the US,8.8,100.0,5
+C,non-White,14.0,20.0,5
+C,aged 70+,1.5,100.0,5
+C,earning >50K,24.9,40.0,5

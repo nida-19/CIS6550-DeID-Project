@@ -1,0 +1,4 @@
+release,targets,unique_correct,unique_wrong,ambiguous,no_match,targets_suppressed,unique_correct_pct,expected_reid_pct,median_matches_if_released
+A,2000,144,0,1856,0,0,7.2,11.5,131.0
+B,2000,0,0,1992,8,8,0.0,0.9,887.0
+C,2000,0,0,2000,0,0,0.0,0.18,2516.0

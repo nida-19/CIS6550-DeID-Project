@@ -1,0 +1,16 @@
+{
+  "records": 30162,
+  "targets": 2000,
+  "k": 3,
+  "seed": 6550,
+  "unique_reid_pct": {
+    "A": 7.2,
+    "B": 0.0,
+    "C": 0.0
+  },
+  "expected_reid_pct": {
+    "A": 11.5,
+    "B": 0.9,
+    "C": 0.18
+  }
+}

@@ -1,0 +1,4 @@
+age,sex,race,marital_status,native_country,education,workclass,hours_per_week,income,occupation
+20-29,Female,Asian-Pac-Islander,Married,United-States,Some-college,Private,39,<=50K,Adm-clerical
+20-29,Female,Asian-Pac-Islander,Married,United-States,Some-college,Private,35,<=50K,Other-service
+20-29,Female,Asian-Pac-Islander,Married,United-States,Some-college,Private,40,<=50K,Prof-specialty

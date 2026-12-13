@@ -1,0 +1,4 @@
+release,equivalence classes (before suppression),records in classes of size 1,records in classes < k,records suppressed,records released,min class size (after),median class size (after),is 3-anonymous
+A,3426,2080,2954,0,30162,1,107.0,False
+B,440,106,206,206,29956,3,887.0,True
+C,63,1,5,5,30157,3,2483.0,True

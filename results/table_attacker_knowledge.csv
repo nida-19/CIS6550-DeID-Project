@@ -1,0 +1,7 @@
+attacker knows,#QIs,unique records %,records in classes < 3 %
+age + sex,2,0.01,0.03
+age + sex + native_country,3,3.05,5.1
+age + sex + race + native_country,4,4.03,6.27
+age + sex + race + marital_status + native_country,5,6.9,9.79
+age + sex + race + marital_status + native_country + education,6,16.27,22.27
+age + sex + race + marital_status + native_country + education + workclass,7,25.37,34.51

@@ -1,0 +1,17 @@
+age20,sex,income,noisy_count
+17-29,Female,<=50K,3393
+17-29,Female,>50K,121
+17-29,Male,<=50K,4898
+17-29,Male,>50K,373
+30-49,Female,<=50K,3725
+30-49,Female,>50K,737
+30-49,Male,<=50K,6552
+30-49,Male,>50K,4096
+50-69,Female,<=50K,1419
+50-69,Female,>50K,246
+50-69,Male,<=50K,2314
+50-69,Male,>50K,1844
+70+,Female,<=50K,138
+70+,Female,>50K,8
+70+,Male,<=50K,222
+70+,Male,>50K,83
